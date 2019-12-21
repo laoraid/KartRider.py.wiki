@@ -1,8 +1,6 @@
 # 설치
 ```console
 > pip install KartRider
-```
-```console
 > python -m KartRider -d DOWNLOAD_DIR
 ```
 로 메타데이터를 다운로드 합니다.
